@@ -25,6 +25,7 @@ Install Clerk’s Next.js package:
 ```bash
 npm install @clerk/nextjs
 
+---
 
 ## 🛠️ Environment & Middleware Setup
 
