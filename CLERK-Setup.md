@@ -151,4 +151,17 @@ CLERK_SECRET_KEY=your_secret_key
 WEBHOOK_SECRET=your_webhook_secret
 ```
 
-5.Deploy and monitor your build logs for successful deployment.
+5. Deploy and monitor your build logs for successful deployment.
+---
+
+## ✅ Step 6: Test Your Webhook
+
+1. In the Clerk Dashboard, go to your Webhook endpoint.
+
+2. Use "Send Example Event" to trigger a test.
+
+3. Open your Render logs and confirm the event was successfully received and processed.
+---
+
+##💡 You’re all set!
+Clerk is now fully integrated with Money Mind AI, and you’re ready to build secure, smart finance features!
