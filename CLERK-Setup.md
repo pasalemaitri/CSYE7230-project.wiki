@@ -106,3 +106,19 @@ export async function POST(req: Request) {
   return new Response('', { status: 200 });
 }
 ```
+## 🌐 Step 4: Register Webhook on Clerk
+
+1. In the Clerk dashboard, go to the Webhooks tab.
+
+2. Click "Add Endpoint".
+
+3. Enter the following URL:
+
+
+```bash
+https://your-moneymind-ai.onrender.com/api/webhooks/clerk
+```
+4. Choose relevant events (e.g., user.created).
+
+5. Save the endpoint and copy the WEBHOOK_SECRET.
+
