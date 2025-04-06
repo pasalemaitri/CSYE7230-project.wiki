@@ -26,7 +26,7 @@ Install Clerk’s Next.js package:
 npm install @clerk/nextjs
 
 ---
-
+# Money Mind AI Setup 
 Create a .env.local file in your project root and add the following:
 
 env
