@@ -163,5 +163,7 @@ WEBHOOK_SECRET=your_webhook_secret
 3. Open your Render logs and confirm the event was successfully received and processed.
 ---
 
-##💡 You’re all set!
+## 💡 You’re all set!
 Clerk is now fully integrated with Money Mind AI, and you’re ready to build secure, smart finance features!
+
+--
