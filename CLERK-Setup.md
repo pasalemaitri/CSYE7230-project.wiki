@@ -24,3 +24,12 @@ Install Clerk’s Next.js package:
 
 ```bash
 npm install @clerk/nextjs
+
+
+## 🛠️ Environment & Middleware Setup
+
+### 1. Create a `.env.local` file in your project root and add the following:
+
+```env
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=your_publishable_key
+CLERK_SECRET_KEY=your_secret_key
