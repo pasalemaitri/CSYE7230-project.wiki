@@ -121,4 +121,34 @@ https://your-moneymind-ai.onrender.com/api/webhooks/clerk
 4. Choose relevant events (e.g., user.created).
 
 5. Save the endpoint and copy the WEBHOOK_SECRET.
+---
 
+## 🚀 Step 5: Deploy to Render.com
+
+1. Go to [Render.com](https://render.com/) and create a new Web Service.
+
+2. Link your GitHub repository that contains the Money Mind AI code.
+
+3. Configure the following build settings:
+
+Build Command:
+
+```bash
+npm run build
+```
+
+Start Command:
+
+```bash
+npm start
+```
+
+4. Add the following environment variables:
+
+```bash
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=your_publishable_key
+CLERK_SECRET_KEY=your_secret_key
+WEBHOOK_SECRET=your_webhook_secret
+```
+
+5.Deploy and monitor your build logs for successful deployment.
