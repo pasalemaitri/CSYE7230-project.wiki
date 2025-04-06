@@ -52,7 +52,7 @@ export const config = {
 
 ---
 
-🔁 Step 3: Add Clerk Webhook Integration
+## 🔁 Step 3: Add Clerk Webhook Integration
 Install required dependencies:
 
 bash
